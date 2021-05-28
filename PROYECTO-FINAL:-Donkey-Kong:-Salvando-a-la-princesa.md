@@ -111,7 +111,7 @@ Para comenzar tenemos un script _variables_globales.gd_ en el que se almacenan t
 
 ![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/22.PNG)Imagen 22
 
-**a. SCORE**
+**a. MARTILLO**
 
 Martillo es un nodo KinematicBody2D, lo elegimos hacer de este tipo para tener control total de cada movimiento y reacción del nodo, ya que afecta directamente a los nodos de Barril y Mario. En este elemento del juego aplicamos las fórmulas (1) y (2)  presentes en la Introducción del documento. Estas serán las que calcularán la posición al instante de nuestro martillo con valores iniciales predeterminados y otros dados por la posición de Mario.
 
