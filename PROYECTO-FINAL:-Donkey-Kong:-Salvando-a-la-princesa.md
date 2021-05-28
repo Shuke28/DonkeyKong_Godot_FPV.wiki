@@ -87,7 +87,7 @@ Imágenes 14, 15 y 16 (respectivamente)
 
 Imagen 17
 
-**f. MARTILLOS **
+**f. MARTILLOS**
 
 Estos serán los proyectiles de nuestro personaje principal, Mario, que serán lanzados mientras da un salto. Al chocar con el piso de las plataformas estos desaparecen drásticamente, mientras no desaparezcan Mario no podrá lanzar otro martillo. Tienen la capacidad de acabar con los _Barriles_ lanzados por el Malvado Donkey Kong.
 
