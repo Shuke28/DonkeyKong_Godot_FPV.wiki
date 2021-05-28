@@ -50,6 +50,69 @@ Imagen 3
 
 Nuestro villano, que intentará a toda costa que Mario llegue con la princesa Peach para que la rescate, estará lanzando barriles constantemente (Imagen 4 y 5) para poder acabar con Mario. Lanzará un total de 25 barriles, y cuando termine de lanzarlos empezará darse golpes en el pecho (Imagen 6) esperando a que los barriles hagan su trabajo.
 
-![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/4.PNG)Imagen 4
-![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/5.PNG)Imagen 5
-![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/6.PNG)Imagen 6
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/4.PNG)
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/5.PNG)
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/6.PNG)
+
+Imagen 4, 5 y 6 (respectivamente)
+
+**d. PRINCESA**
+
+La princesa estará esperando impacientemente con ansias, mientras se mueve de izquierda a derecha en la misma posición,  en la cima de las plataformas (Imagen 7) a ser rescatada por Mario. Cuando llegue Mario aquí (Imagen 8), se adjudica una victoria en el contador de juegos ganados (Imagen 9) y regresa a la _pantalla de inicio_.
+
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/7.PNG)Imagen 7
+
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/8.PNG)Imagen 8
+
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/9.PNG)Imagen 9
+
+**e. MARIO**
+
+Nuestro personaje principal desesperado por salvar a su princesa, el amor de su vida, se moverá de izquierda a derecha por el nivel (Imagen 10 y 11). Buscará a toda costa salvarla subiendo plataformas haciendo uso de escaleras (Imagen 12), además de ir destruyendo barriles (Imagen 13 y 14), lanzados por el villano y malvado Donkey Kong, con martillos infinitos que lanzará a diestra y siniestra. También podrá esquivar los barriles brincándolos (Imagen 15) y evitar ser golpeado por estos, ya que si lo golpean (Imagen 16) perderá una vida y será posicionado en el principio del nivel. Si Mario es derrotado rotundamente por los barriles y pierde sus tres vidas, regresará a la _pantalla de inicio_ (Imagen 17), y el contador de victorias arrasadoras será reiniciado.
+
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/10.PNG)
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/11.PNG)
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/12.PNG)
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/13.PNG)
+
+Imágenes 10, 11, 12 y 13 (respectivamente)
+
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/14.PNG)
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/15.PNG)
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/16.PNG)
+
+Imágenes 14, 15 y 16 (respectivamente)
+
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/17.PNG)
+
+Imagen 17
+
+**f. MARTILLOS **
+
+Estos serán los proyectiles de nuestro personaje principal, Mario, que serán lanzados mientras da un salto. Al chocar con el piso de las plataformas estos desaparecen drásticamente, mientras no desaparezcan Mario no podrá lanzar otro martillo. Tienen la capacidad de acabar con los _Barriles_ lanzados por el Malvado Donkey Kong.
+
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/18.PNG)
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/19.PNG)
+
+Imágenes 18 y 19 (respectivamente)
+
+**g. SCORE**
+
+Aquí se mostrará el progreso del juego. La cantidad de barriles que el villano está lanzando hasta que llegue a su límite de 25. Los barriles que nuestro héroe principal ha destruido con sus martillos infinitos. El tiempo que consta de 180 segundos, si llega a cero Mario regresa a la _pantalla de inicio_. Aparece el contador de la vida que tiene Mario y su marcador de juegos ganados.
+
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/20.PNG)Imagen 20
+
+3. **Desarrollo del proyecto**
+
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/21.png?raw=true)Imagen 21
+
+Para comenzar el desarrollo del proyecto nos fuimos enfocando primero en los nodos de menor jerarquía dentro de nuestro diagrama para realizar la gran escena. 
+Para comenzar tenemos un script _variables_globales.gd_ en el que se almacenan todas las variables que necesitan y modifican uno o más nodos a lo largo del juego, por lo que este documento no está afiliado a algún nodo en particular ya que se compila automáticamente durante la ejecución del programa.
+
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/22.PNG)Imagen 22
+
+**a. SCORE**
+
+Martillo es un nodo KinematicBody2D, lo elegimos hacer de este tipo para tener control total de cada movimiento y reacción del nodo, ya que afecta directamente a los nodos de Barril y Mario. En este elemento del juego aplicamos las fórmulas (1) y (2)  presentes en la Introducción del documento. Estas serán las que calcularán la posición al instante de nuestro martillo con valores iniciales predeterminados y otros dados por la posición de Mario.
+
+![](https://github.com/Shuke28/DonkeyKong_Godot_FPV/blob/master/documentacion/figuras/23.PNG)Imagen 23
